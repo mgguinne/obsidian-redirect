@@ -21,7 +21,7 @@
 <code id="link"></code>
 <script>
  const p=new URLSearchParams(location.search);
- const v=p.get('vault')||'mikez_claude_code';
+ const v=p.get('vault')||'mikez_ai_agents';
  const f=p.get('file')||'';
  const t=`obsidian://open?vault=${encodeURIComponent(v)}&file=${encodeURIComponent(f)}`;
  document.getElementById('link').innerHTML=`<a href="${t}">${t}</a>`;
